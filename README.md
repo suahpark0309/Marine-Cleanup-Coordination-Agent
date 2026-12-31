@@ -8,15 +8,16 @@
 |---|---|---|
 | `agent.py` | 팀원 1 (역할 1 · 에이전트) | 빈 파일 |
 | `rag.py`, `safety.py`, `evaluate.py`, `test_cases.csv` | 팀원 2 (역할 2 · RAG·안전) | 초안 있음 |
-| `app.py`, `weather.py` | 팀원 3 (역할 3 · 화면) | 빈 파일 |
-| `plan_tools.py`, `data/`, `docs/` | 팀원 4 (역할 4 · 데이터) | 빈 파일 |
+| `app.py`, `weather.py` | 팀원 3 (역할 3 · 화면) | 초안 있음 |
+| `plan_tools.py`, `data/`, `docs/` | 팀원 4 (역할 4 · 데이터) | 초안 있음 |
 
-빈 파일에는 담당을 적은 주석 한 줄만 있습니다. `data/`와 `docs/`의 파일은 그 줄을 지우고 내용을 넣어 주세요. 주석이 남아 있으면 표를 제대로 읽을 수 없습니다.
+빈 파일에는 담당을 적은 주석 한 줄만 있습니다.
 
 ## 시작하기
 
-1. `pip install google-genai python-dotenv`
-2. `env_example.txt`를 복사해 이름을 `.env`로 바꾸고 제미나이 API 키를 넣습니다. `.env`는 GitHub에 올리지 않습니다.
-3. `python evaluate.py 가짜`로 연습 실행을 해 봅니다. `agent.py`와 `plan_tools.py`가 채워지기 전에는 이 연습 모드만 끝까지 실행됩니다.
+1. `pip install google-genai python-dotenv pandas streamlit`
+2. `env_example.txt`를 복사해 이름을 `.env`로 바꾸고 제미나이 API 키를 넣습니다. 날씨 조회에는 기상청 키와 격자 좌표(`KMA_`로 시작하는 값)도 필요합니다. `.env`는 GitHub에 올리지 않습니다.
+3. `python evaluate.py 가짜`로 연습 실행을 해 봅니다. `python evaluate.py 계산`은 계획 검사를 점검합니다. 옵션 없는 `python evaluate.py`는 `agent.py`가 채워진 뒤에 실행됩니다.
+4. `python -m streamlit run app.py`로 화면을 엽니다. `agent.py`가 빈 파일인 동안에는 연결 오류가 나오므로, 시연 모드로 보려면 자기 컴퓨터에서 `agent.py`를 잠시 다른 폴더로 옮기고 실행합니다.
 
 역할 2 코드의 자세한 사용법은 [역할2_사용법.md](역할2_사용법.md)에 있습니다.

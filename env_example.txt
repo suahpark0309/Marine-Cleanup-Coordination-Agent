@@ -1,2 +1,9 @@
 # 이 파일을 복사해 이름을 .env로 바꾸고 키를 넣으세요. .env는 GitHub에 올리지 않습니다.
 GEMINI_API_KEY=
+
+# 날씨 조회(weather.py)에 필요합니다. NX, NY는 기상청 격자 좌표입니다.
+KMA_API_KEY=
+KMA_NX=
+KMA_NY=
+# 선택: 행사 토요일 날짜. 예: 2027-01-02
+EVENT_DATE=
